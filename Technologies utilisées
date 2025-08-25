@@ -1,0 +1,7 @@
+Technologies utilisées
+	•	Python
+	•	BeautifulSoup / Requests → Web scraping
+	•	Pandas / NumPy → Traitement des données
+	•	NLTK → Prétraitement du langage naturel (tokenisation, stopwords, stemming)
+	•	Scikit-learn → Vectorisation TF-IDF & Modèle de Régression Logistique
+	•	Joblib → Sauvegarde du modèle et du vectorizer
